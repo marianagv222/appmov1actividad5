@@ -3,12 +3,12 @@ package com.example;
 public class ParqueExplora  implements EspacioCultural {
 
     @Override
-    public void mostrarHorarios() {
+    public void mostrarHorario() {
         System.out.println("8:30 a.m. a 5:00 p.m.");
     }
 
     @Override
-    public String obtenerRequisitoDeEntrada() {
+    public String obtenerRequisitoEntrada() {
         return "Boleta Pagada";
     }
 

@@ -12,10 +12,11 @@ public class Main {
 
     for (EspacioCultural lugar : Lugares) {
         System.out.println("Información del " + lugar.getClass().getSimpleName() + ":");
-        lugar.mostrarHorarios();
-        System.out.println(lugar.obtenerRequisitoDeEntrada());
+        lugar.mostrarHorario();
+        System.out.println(lugar.obtenerRequisitoEntrada());
         lugar.realizarActividadPrincipal();
         System.out.println();
+        System.out.println("-----------------------------------");
     }
 }
 }

@@ -1,7 +1,7 @@
 package com.example;
 
 public interface EspacioCultural {
-void mostrarHorarios();
-String obtenerRequisitoDeEntrada();
+void mostrarHorario();
+String obtenerRequisitoEntrada();
 void realizarActividadPrincipal();
 }
